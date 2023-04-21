@@ -6,7 +6,7 @@
   - Créer une entité `Trash` représentant un déchet
   - Créer une vue `trash.fxml` chargé d'afficher la page pour jeter des déchets
   - Créer un service `TrashService` contenant toutes les fonctions pour jeter des déchets
-    - Créer une fonction `putTrashInBin` chargé de mettre un déchet dans une poubelle
+    - Créer une fonction `putTrashInBin` dans le `TrashService` chargé de mettre un déchet dans une poubelle
     - ...
   - Créer un `TrashController` chargé de faire le lien entre le `TrashService` et la vue `trash.fxmlè
     
