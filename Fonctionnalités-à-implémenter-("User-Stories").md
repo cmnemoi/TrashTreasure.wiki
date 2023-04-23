@@ -4,7 +4,7 @@
   
   - Créer une entité `Bin` représentant une poubelle
   - Créer une entité `Trash` représentant un déchet
-  - Créer une vue `trash.fxml` chargé d'afficher la page pour jeter des déchets
+  - Créer une vue `trash.fxml` chargée d'afficher la page pour jeter des déchets
   - Créer un service `TrashService` contenant toutes les fonctions pour jeter des déchets
     - Créer une fonction `putTrashIntoBin(Trash trash, Bin bin)` dans le `TrashService` chargée de mettre un déchet dans une poubelle
     - Créer une fonction `addFidelityPointsToUser(User user)` dans le `TrashService` chargée d'ajouter des points de fidélité
