@@ -1,5 +1,11 @@
 # Fonctionnalités à implémenter
 
+-  Les informations (points, bons d’achat…) sur les utilisateurs doivent être stockées dans une base de données. Lors d’une reconnexion les informations ne doivent pas être perdues :heavy_check_mark: 
+
+- L'utilisateur doit être capable de rentrer ses identifiants pour se connecter à son compte :heavy_check_mark: 
+    - Créer une entité `User` représentant un utilisateur
+    - Créer une vue `login.fxml` permettant à l'utilisateur
+
 - L'utilisateur doit être capable de sélectionner un déchet et la poubelle où elle l’a jeté pour gagner (ou pas) des points de fidélité
   
   - Créer une entité `Bin` représentant une poubelle
@@ -15,17 +21,7 @@
   - Créer un `FidelityPointsSercice` chargé de contenir toutes les fonctions chargées de la conversion des points de fidélité
     - Créer une fonction `addVoucherToUser(Voucher voucher, User user)` pour donner un bon d'achat à un utilisateur
 
-- L'utilisateur doit être capable de rentrer ses identifiants pour se connecter à son compte
-    - Créer une entité `User` représentant un utilisateur
-    - Créer une vue `login.fxml` permettant à l'utilisateur
-
 - L'utilisateur doit être capable de voir son solde de points de fidélité
   - Afficher sur toutes les pages / vues le nom de l'utilisateur et son nombre de points
 
 - L'administrateur du centre de dépôt peut consulter des statistiques sur les poubelles
-
-
-- Les informations (points, bons d’achat…) sur les utilisateurs doivent être stockées dans une base de données. Lors d’une reconnexion les informations ne doivent pas être perdues - à discuter / bonus
-
-
-
