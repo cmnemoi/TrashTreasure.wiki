@@ -9,7 +9,7 @@
 - L'utilisateur doit être capable de sélectionner un déchet et la poubelle où elle l’a jeté pour gagner (ou pas) des points de fidélité
   
   - Créer une entité `Bin` représentant une poubelle
-  - Créer une entité `Trash` représentant un déchet
+  - Créer une entité `Trash` représentant un déchet déposé
   - Créer une vue `trash.fxml` chargée d'afficher la page pour jeter des déchets
   - Créer un service `TrashService` contenant toutes les fonctions pour jeter des déchets
     - Créer une fonction `putTrashIntoBin(Trash trash, Bin bin)` dans le `TrashService` chargée de mettre un déchet dans une poubelle
