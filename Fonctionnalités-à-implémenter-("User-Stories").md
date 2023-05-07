@@ -24,4 +24,9 @@
 - L'utilisateur doit être capable de voir son solde de points de fidélité
   - Afficher sur toutes les pages / vues le nom de l'utilisateur et son nombre de points
 
+- L'utilisateur doit être capable de voir ses bons d'achats et ses dépôts
+  - Créer une page Mon Compte
+    - Créer une page Coupons
+    - Créer une page Dépôts
+
 - L'administrateur du centre de dépôt peut consulter des statistiques sur les poubelles
