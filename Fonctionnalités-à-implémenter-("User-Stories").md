@@ -4,17 +4,17 @@
 
 - L'utilisateur doit être capable de rentrer ses identifiants pour se connecter à son compte :heavy_check_mark: 
     - Créer une entité `User` représentant un utilisateur :heavy_check_mark: 
-    - Créer une vue `login.fxml` permettant à l'utilisateur de s'inscrire et de se connecter :heavy_check_mark: 
+    - Créer une vue `loginView.fxml` permettant à l'utilisateur de s'inscrire et de se connecter :heavy_check_mark: 
 
 - L'utilisateur doit être capable de sélectionner un déchet et la poubelle où elle l’a jeté pour gagner (ou pas) des points de fidélité
   
   - Créer une entité `Bin` représentant une poubelle
   - Créer une entité `Trash` représentant un déchet déposé
-  - Créer une vue `trash.fxml` chargée d'afficher la page pour jeter des déchets
+  - Créer une vue `trashView.fxml` chargée d'afficher la page pour jeter des déchets
   - Créer un service `TrashService` contenant toutes les fonctions pour jeter des déchets
-    - Créer une fonction `putTrashIntoBin(String trashName, String binColor)` dans le `TrashService` chargée de mettre un déchet dans une poubelle
+    - Créer une fonction `putTrashIntoBin(String trashName, String binColor, User user)` dans le `TrashService` chargée de mettre un déchet dans une poubelle
     - Créer une fonction `addFidelityPointsToUser(User user)` dans le `TrashService` chargée d'ajouter des points de fidélité
-  - Créer un `TrashController` chargé de faire le lien entre le `TrashService` et la vue `trash.fxml`
+  - Créer un `TrashController` chargé de faire le lien entre le `TrashService` et la vue `trashView.fxml`
     
 - L'utilisateur doit être capable d’accéder à une page pour convertir ses points en bons d’achats
   - Créer une entité `Voucher` (bon d'achat)
