@@ -18,7 +18,7 @@
     
 - L'utilisateur doit être capable d’accéder à une page pour convertir ses points en bons d’achats
   - Créer une entité `Voucher` (bon d'achat)
-  - Créer un `FidelityPointsSercice` chargé de contenir toutes les fonctions chargées de la conversion des points de fidélité
+  - Créer un `VoucherService` chargé de contenir toutes les fonctions chargées de la conversion des points de fidélité
     - Créer une fonction `addVoucherToUser(Voucher voucher, User user)` pour donner un bon d'achat à un utilisateur
 
 - L'utilisateur doit être capable de voir son solde de points de fidélité
