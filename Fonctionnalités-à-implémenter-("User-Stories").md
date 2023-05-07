@@ -3,8 +3,8 @@
 -  Les informations (points, bons d’achat…) sur les utilisateurs doivent être stockées dans une base de données. Lors d’une reconnexion les informations ne doivent pas être perdues :heavy_check_mark: 
 
 - L'utilisateur doit être capable de rentrer ses identifiants pour se connecter à son compte :heavy_check_mark: 
-    - Créer une entité `User` représentant un utilisateur
-    - Créer une vue `login.fxml` permettant à l'utilisateur
+    - Créer une entité `User` représentant un utilisateur :heavy_check_mark: 
+    - Créer une vue `login.fxml` permettant à l'utilisateur de s'inscrire et de se connecter :heavy_check_mark: 
 
 - L'utilisateur doit être capable de sélectionner un déchet et la poubelle où elle l’a jeté pour gagner (ou pas) des points de fidélité
   
