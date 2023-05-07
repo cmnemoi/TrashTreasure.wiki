@@ -12,7 +12,7 @@
   - Créer une entité `Trash` représentant un déchet déposé
   - Créer une vue `trash.fxml` chargée d'afficher la page pour jeter des déchets
   - Créer un service `TrashService` contenant toutes les fonctions pour jeter des déchets
-    - Créer une fonction `putTrashIntoBin(Trash trash, Bin bin)` dans le `TrashService` chargée de mettre un déchet dans une poubelle
+    - Créer une fonction `putTrashIntoBin(String trashName, String binColor)` dans le `TrashService` chargée de mettre un déchet dans une poubelle
     - Créer une fonction `addFidelityPointsToUser(User user)` dans le `TrashService` chargée d'ajouter des points de fidélité
   - Créer un `TrashController` chargé de faire le lien entre le `TrashService` et la vue `trash.fxml`
     
